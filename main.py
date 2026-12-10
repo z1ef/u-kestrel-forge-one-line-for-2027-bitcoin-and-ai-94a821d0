@@ -27,7 +27,6 @@ LINE = (
 def main() -> None:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    os.chmod(out_dir, 0o755)
     path = os.path.join(out_dir, "entry.txt")
     data = LINE.encode("utf-8")
     # The gate counts characters (143), not bytes (145: the em dash is
